@@ -1,1 +1,1 @@
-# KagiChain
+# DikaChain
