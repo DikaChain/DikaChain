@@ -33,7 +33,6 @@ Explore the technical architecture, consensus mechanisms, and underlying princip
 
 **[Read the Official DikaChain White Paper (PDF)](Docs/White-paper/DikaChain-Whitepaper.pdf)**
 
-
 DikaChain is a proposed open-source, decentralized network of blockchain's.
 
 The project is intended to be developed using different high-level and low-level programming languages.
