@@ -39,9 +39,7 @@ The project is intended to be developed using different high-level and low-level
 
 DikaChain is open to both criticism and support. Constructive criticism, technical reviews, and contributions are welcome.
 
-Anyone interested in contributing is welcome, as expertise across different technical fields will be required.
-
-Contact
+Everyone is welcome to contribute, as expertise across different technical fields is necessary.
 
 To reach out, contact:
 
