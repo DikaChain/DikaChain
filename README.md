@@ -27,6 +27,11 @@ Every coin in DikaChain is controlled by a private key rather than a smart contr
 
 This makes every coin native to the network. Furthermore, because every coin is managed through private keys rather than individual smart contracts, DikaChain acts as one global decentralized exchange.
 
+## DikaChain White Paper
+
+Explore the technical architecture, consensus mechanisms, and underlying principles of DikaChain.
+
+**[Read the Official DikaChain White Paper (PDF)](Docs/white-paper/DikaChain-Whitepaper.pdf)**
 Open Source and Contributions
 
 DikaChain is a proposed open-source, decentralized network of blockchain's.
