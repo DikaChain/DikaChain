@@ -31,8 +31,8 @@ This makes every coin native to the network. Furthermore, because every coin is 
 
 Explore the technical architecture, consensus mechanisms, and underlying principles of DikaChain.
 
-**[Read the Official DikaChain White Paper (PDF)](Docs/white-paper/DikaChain-Whitepaper.pdf)**
-Open Source and Contributions
+**[Read the Official DikaChain White Paper (PDF)](Docs/White paper/DikaChain-Whitepaper.pdf)**
+
 
 DikaChain is a proposed open-source, decentralized network of blockchain's.
 
